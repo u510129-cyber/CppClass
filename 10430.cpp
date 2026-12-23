@@ -20,13 +20,13 @@ int main()
 	if (choice == 1)
 	{
 		energy = energy - 5;
-		cout << endl << "你扶著草地爬起，環顧四周。你被大自然懷繞著，樹、花、草遍地都是，氛圍寂靜神秘，如同童話世界的魔法森林，美得不像話。" << endl;
+		cout << endl << "Energy:" << energy << endl;
+		cout << "你扶著草地爬起，環顧四周。你被大自然懷繞著，樹、花、草遍地都是，氛圍寂靜神秘，如同童話世界的魔法森林，美得不像話。" << endl;
 		cout << "你開始回想:印象中，你只是個剛寫完作業的學生，剛爬上床準備好好休息。" << endl;
 		cout << "忽然地，感覺從床上落了下去，就掉到了這裡。" << endl;
 		cout << "現在你感覺神體沉甸甸的，實在沒力氣站起來。" << endl;
 		cout << "一轉眼，你望見一旁的草叢長著酷似蘋果的果實……" << endl; 
-		cout << "Energy:" << energy << endl;
-		cout << "是否摘一顆來吃?\n1.是\n2.否" << endl;
+		cout << "是否摘一顆來吃?\n1.否\n2.是" << endl;
 		
 		if(!(cin >> choice))
 		{
@@ -34,14 +34,14 @@ int main()
     		return 0;
 		}
 		
-		if(choice == 1)
+		if(choice == 2)
 		{
 			energy = energy + 10;
 			cout << "Energy:" << energy << endl;
 			cout << "你感覺有能力多了!" << endl; 
 		}
 		
-		else if(choice == 2)
+		else if(choice == 1)
 		{
 			cout << "你不打算進食，漸漸的，你感覺越來越累……\n[壞結局:精疲力盡]" << endl;
 			return 0; 
